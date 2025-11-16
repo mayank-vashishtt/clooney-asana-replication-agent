@@ -1,0 +1,43 @@
+openapi: 3.0.2
+info:
+  title: Asana-like Backend API
+  version: "0.1.0"
+paths:
+  /home/summary:
+    get:
+      summary: Get home summary
+      responses:
+        "200":
+          description: Successful response
+  /projects/:
+    get:
+      summary: List projects
+      parameters:
+        - in: query
+          name: q
+          schema:
+            type: string
+          description: Search query
+      responses:
+        "200":
+          description: Successful response
+  /tasks/:
+    get:
+      summary: List tasks
+      parameters:
+        - in: query
+          name: project_id
+          schema:
+            type: integer
+        - in: query
+          name: assignee_id
+          schema:
+            type: integer
+        - in: query
+          name: label
+          schema:
+            type: string
+      responses:
+        "200":
+          description: Successful response
+

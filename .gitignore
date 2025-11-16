@@ -1,0 +1,8 @@
+.env
+playwright-storage.json
+node_modules/
+frontend/node_modules/
+frontend/.next/
+*.db
+*.zip
+agent.log

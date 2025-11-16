@@ -1,0 +1,6 @@
+Scaffolded page home
+Scaffolded page projects
+Scaffolded page tasks
+Scaffolded page home
+Scaffolded page projects
+Scaffolded page tasks
